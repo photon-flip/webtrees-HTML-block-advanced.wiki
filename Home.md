@@ -1,3 +1,7 @@
+[![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](http://www.gnu.org/licenses/gpl-3.0)
+![webtrees major version](https://img.shields.io/badge/webtrees-v2.1.x-green)
+# HTML Block Advanced
+
 # Quick Start
 Choosing Compact Sampler from the Template dropdown will load a demonstration HTML Block template.\
 ***Caution!*** *this will overwrite any previously saved content.*\
