@@ -11,3 +11,5 @@ The Vanilla template is simply the collapsible sections with Lorem ipsum placeho
 Next add a Title and Save. View the result in the HTML Compact Block you have added to your My Page or Tree Home Page.
 
 More to come.....
+
+[Quick Start](#Quick Start)
